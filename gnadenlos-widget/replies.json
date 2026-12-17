@@ -1,0 +1,11 @@
+{"https://gnadenlos-tm.de/api/widget": {"updatedAt": 1797528375516, "clans": [
+ {"tag": "#2AAA", "name": "GNADENLOS™", "color": "#3056C8",
+  "war": {"type": "cwl", "state": "inWar", "opponent": "Die Wikinger", "stars": [20, 18], "destruction": [70.4, 66], "attacks": [9, 15], "teamSize": 15, "startTime": 1797524775000, "endTime": 1797611175000, "day": 3, "days": 7},
+  "cwl": {"season": "2026-12", "state": "inWar", "days": [35, 31, 20, null, null, null, null], "stars": 86, "wins": 2, "rounds": 7},
+  "ck": {"month": "2026-12", "wars": 4, "wins": 3, "losses": 1, "draws": 0, "top": [{"name": "Nick", "points": 40}, {"name": "Lara", "points": 36}, {"name": "Kevin", "points": 30}, {"name": "Mo", "points": 28}, {"name": "Sven", "points": 24}, {"name": "Ana", "points": 20}]}},
+ {"tag": "#2BBB", "name": "GL Academy",
+  "war": {"type": "ck", "state": "inWar", "opponent": "Night Raiders", "stars": [50, 44], "destruction": [60.2, 55.8], "attacks": [20, 60], "teamSize": 30, "startTime": 1797500000000, "endTime": 1797586400000},
+  "cwl": null,
+  "ck": {"month": "2026-12", "wars": 5, "wins": 2, "losses": 2, "draws": 1, "top": [{"name": "Tim", "points": 44}, {"name": "Jule", "points": 41}, {"name": "Ben", "points": 33}]}},
+ {"tag": "#2CCC", "name": "GL Farm", "war": null, "cwl": null, "ck": null}
+]}}

@@ -1,0 +1,7 @@
+# Vom Widget-Prüfprogramm erzeugt
+*.svg
+index.html
+preview.json
+start.js
+.rounds.json
+kept/
